@@ -1,0 +1,367 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\ASUS\\Documents\\ProyectosASP\\MiTiendaMVC\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{E8FBC8B2-8BEB-479C-8526-03BD533AD913}|MiTiendaMVC\\MiTiendaMVC.csproj|c:\\users\\asus\\documents\\proyectosasp\\mitiendamvc\\mitiendamvc\\views\\productos\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{E8FBC8B2-8BEB-479C-8526-03BD533AD913}|MiTiendaMVC\\MiTiendaMVC.csproj|solutionrelative:mitiendamvc\\views\\productos\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E8FBC8B2-8BEB-479C-8526-03BD533AD913}|MiTiendaMVC\\MiTiendaMVC.csproj|c:\\users\\asus\\documents\\proyectosasp\\mitiendamvc\\mitiendamvc\\views\\home\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{E8FBC8B2-8BEB-479C-8526-03BD533AD913}|MiTiendaMVC\\MiTiendaMVC.csproj|solutionrelative:mitiendamvc\\views\\home\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E8FBC8B2-8BEB-479C-8526-03BD533AD913}|MiTiendaMVC\\MiTiendaMVC.csproj|c:\\users\\asus\\documents\\proyectosasp\\mitiendamvc\\mitiendamvc\\views\\productos\\delete.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{E8FBC8B2-8BEB-479C-8526-03BD533AD913}|MiTiendaMVC\\MiTiendaMVC.csproj|solutionrelative:mitiendamvc\\views\\productos\\delete.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E8FBC8B2-8BEB-479C-8526-03BD533AD913}|MiTiendaMVC\\MiTiendaMVC.csproj|c:\\users\\asus\\documents\\proyectosasp\\mitiendamvc\\mitiendamvc\\views\\productos\\details.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{E8FBC8B2-8BEB-479C-8526-03BD533AD913}|MiTiendaMVC\\MiTiendaMVC.csproj|solutionrelative:mitiendamvc\\views\\productos\\details.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E8FBC8B2-8BEB-479C-8526-03BD533AD913}|MiTiendaMVC\\MiTiendaMVC.csproj|c:\\users\\asus\\documents\\proyectosasp\\mitiendamvc\\mitiendamvc\\wwwroot\\css\\steampunk.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}",
+      "RelativeMoniker": "D:0:0:{E8FBC8B2-8BEB-479C-8526-03BD533AD913}|MiTiendaMVC\\MiTiendaMVC.csproj|solutionrelative:mitiendamvc\\wwwroot\\css\\steampunk.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\ASUS\\Documents\\ProyectosASP\\MiTiendaMVC\\MiTiendaMVC\\Migrations\\20260613012426_AgregarCiudadRelacion_v2.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:MiTiendaMVC\\Migrations\\20260613012426_AgregarCiudadRelacion_v2.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E8FBC8B2-8BEB-479C-8526-03BD533AD913}|MiTiendaMVC\\MiTiendaMVC.csproj|c:\\users\\asus\\documents\\proyectosasp\\mitiendamvc\\mitiendamvc\\models\\producto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E8FBC8B2-8BEB-479C-8526-03BD533AD913}|MiTiendaMVC\\MiTiendaMVC.csproj|solutionrelative:mitiendamvc\\models\\producto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E8FBC8B2-8BEB-479C-8526-03BD533AD913}|MiTiendaMVC\\MiTiendaMVC.csproj|c:\\users\\asus\\documents\\proyectosasp\\mitiendamvc\\mitiendamvc\\data\\applicationdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E8FBC8B2-8BEB-479C-8526-03BD533AD913}|MiTiendaMVC\\MiTiendaMVC.csproj|solutionrelative:mitiendamvc\\data\\applicationdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E8FBC8B2-8BEB-479C-8526-03BD533AD913}|MiTiendaMVC\\MiTiendaMVC.csproj|c:\\users\\asus\\documents\\proyectosasp\\mitiendamvc\\mitiendamvc\\models\\ciudad.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E8FBC8B2-8BEB-479C-8526-03BD533AD913}|MiTiendaMVC\\MiTiendaMVC.csproj|solutionrelative:mitiendamvc\\models\\ciudad.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\ASUS\\Documents\\ProyectosASP\\MiTiendaMVC\\MiTiendaMVC\\Migrations\\20260613012120_AgregarCiudadRelacion_v2.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:MiTiendaMVC\\Migrations\\20260613012120_AgregarCiudadRelacion_v2.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\ASUS\\Documents\\ProyectosASP\\MiTiendaMVC\\MiTiendaMVC\\Migrations\\20260613011835_AgregarCiudadRelacion.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:MiTiendaMVC\\Migrations\\20260613011835_AgregarCiudadRelacion.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E8FBC8B2-8BEB-479C-8526-03BD533AD913}|MiTiendaMVC\\MiTiendaMVC.csproj|c:\\users\\asus\\documents\\proyectosasp\\mitiendamvc\\mitiendamvc\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{E8FBC8B2-8BEB-479C-8526-03BD533AD913}|MiTiendaMVC\\MiTiendaMVC.csproj|solutionrelative:mitiendamvc\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E8FBC8B2-8BEB-479C-8526-03BD533AD913}|MiTiendaMVC\\MiTiendaMVC.csproj|c:\\users\\asus\\documents\\proyectosasp\\mitiendamvc\\mitiendamvc\\views\\productos\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{E8FBC8B2-8BEB-479C-8526-03BD533AD913}|MiTiendaMVC\\MiTiendaMVC.csproj|solutionrelative:mitiendamvc\\views\\productos\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E8FBC8B2-8BEB-479C-8526-03BD533AD913}|MiTiendaMVC\\MiTiendaMVC.csproj|c:\\users\\asus\\documents\\proyectosasp\\mitiendamvc\\mitiendamvc\\views\\productos\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{E8FBC8B2-8BEB-479C-8526-03BD533AD913}|MiTiendaMVC\\MiTiendaMVC.csproj|solutionrelative:mitiendamvc\\views\\productos\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E8FBC8B2-8BEB-479C-8526-03BD533AD913}|MiTiendaMVC\\MiTiendaMVC.csproj|c:\\users\\asus\\documents\\proyectosasp\\mitiendamvc\\mitiendamvc\\controllers\\productoscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E8FBC8B2-8BEB-479C-8526-03BD533AD913}|MiTiendaMVC\\MiTiendaMVC.csproj|solutionrelative:mitiendamvc\\controllers\\productoscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E8FBC8B2-8BEB-479C-8526-03BD533AD913}|MiTiendaMVC\\MiTiendaMVC.csproj|c:\\users\\asus\\documents\\proyectosasp\\mitiendamvc\\mitiendamvc\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E8FBC8B2-8BEB-479C-8526-03BD533AD913}|MiTiendaMVC\\MiTiendaMVC.csproj|solutionrelative:mitiendamvc\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E8FBC8B2-8BEB-479C-8526-03BD533AD913}|MiTiendaMVC\\MiTiendaMVC.csproj|c:\\users\\asus\\documents\\proyectosasp\\mitiendamvc\\mitiendamvc\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{E8FBC8B2-8BEB-479C-8526-03BD533AD913}|MiTiendaMVC\\MiTiendaMVC.csproj|solutionrelative:mitiendamvc\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E8FBC8B2-8BEB-479C-8526-03BD533AD913}|MiTiendaMVC\\MiTiendaMVC.csproj|c:\\users\\asus\\documents\\proyectosasp\\mitiendamvc\\mitiendamvc\\wwwroot\\css\\site.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}",
+      "RelativeMoniker": "D:0:0:{E8FBC8B2-8BEB-479C-8526-03BD533AD913}|MiTiendaMVC\\MiTiendaMVC.csproj|solutionrelative:mitiendamvc\\wwwroot\\css\\site.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E8FBC8B2-8BEB-479C-8526-03BD533AD913}|MiTiendaMVC\\MiTiendaMVC.csproj|c:\\users\\asus\\documents\\proyectosasp\\mitiendamvc\\mitiendamvc\\migrations\\20260612225846_inicial.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E8FBC8B2-8BEB-479C-8526-03BD533AD913}|MiTiendaMVC\\MiTiendaMVC.csproj|solutionrelative:mitiendamvc\\migrations\\20260612225846_inicial.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 8,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{aa2115a1-9712-457b-9047-dbb71ca2cdd2}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{eefa5220-e298-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{1c4feeaa-4718-4aa9-859d-94ce25d182ba}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{3ae79031-e1bc-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{56df62a4-05a3-4e5b-aa1a-99371ccfb997}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{1c64b9c2-e352-428e-a56d-0ace190b99a6}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "20260613011835_AgregarCiudadRelacion.cs",
+              "DocumentMoniker": "C:\\Users\\ASUS\\Documents\\ProyectosASP\\MiTiendaMVC\\MiTiendaMVC\\Migrations\\20260613011835_AgregarCiudadRelacion.cs",
+              "RelativeDocumentMoniker": "MiTiendaMVC\\Migrations\\20260613011835_AgregarCiudadRelacion.cs",
+              "ToolTip": "C:\\Users\\ASUS\\Documents\\ProyectosASP\\MiTiendaMVC\\MiTiendaMVC\\Migrations\\20260613011835_AgregarCiudadRelacion.cs",
+              "RelativeToolTip": "MiTiendaMVC\\Migrations\\20260613011835_AgregarCiudadRelacion.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-13T01:18:35.131Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "steampunk.css",
+              "DocumentMoniker": "C:\\Users\\ASUS\\Documents\\ProyectosASP\\MiTiendaMVC\\MiTiendaMVC\\wwwroot\\css\\steampunk.css",
+              "RelativeDocumentMoniker": "MiTiendaMVC\\wwwroot\\css\\steampunk.css",
+              "ToolTip": "C:\\Users\\ASUS\\Documents\\ProyectosASP\\MiTiendaMVC\\MiTiendaMVC\\wwwroot\\css\\steampunk.css",
+              "RelativeToolTip": "MiTiendaMVC\\wwwroot\\css\\steampunk.css",
+              "ViewState": "AgIAAH4AAAAAAAAAAAAIwJEAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003000|",
+              "WhenOpened": "2026-06-13T01:04:12.661Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\ASUS\\Documents\\ProyectosASP\\MiTiendaMVC\\MiTiendaMVC\\Views\\Productos\\Index.cshtml",
+              "RelativeDocumentMoniker": "MiTiendaMVC\\Views\\Productos\\Index.cshtml",
+              "ToolTip": "C:\\Users\\ASUS\\Documents\\ProyectosASP\\MiTiendaMVC\\MiTiendaMVC\\Views\\Productos\\Index.cshtml",
+              "RelativeToolTip": "MiTiendaMVC\\Views\\Productos\\Index.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-06-12T23:25:32.794Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Details.cshtml",
+              "DocumentMoniker": "C:\\Users\\ASUS\\Documents\\ProyectosASP\\MiTiendaMVC\\MiTiendaMVC\\Views\\Productos\\Details.cshtml",
+              "RelativeDocumentMoniker": "MiTiendaMVC\\Views\\Productos\\Details.cshtml",
+              "ToolTip": "C:\\Users\\ASUS\\Documents\\ProyectosASP\\MiTiendaMVC\\MiTiendaMVC\\Views\\Productos\\Details.cshtml",
+              "RelativeToolTip": "MiTiendaMVC\\Views\\Productos\\Details.cshtml",
+              "ViewState": "AgIAAAkAAAAAAAAAAAAAABgAAABDAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-06-12T23:26:53.775Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Delete.cshtml",
+              "DocumentMoniker": "C:\\Users\\ASUS\\Documents\\ProyectosASP\\MiTiendaMVC\\MiTiendaMVC\\Views\\Productos\\Delete.cshtml",
+              "RelativeDocumentMoniker": "MiTiendaMVC\\Views\\Productos\\Delete.cshtml",
+              "ToolTip": "C:\\Users\\ASUS\\Documents\\ProyectosASP\\MiTiendaMVC\\MiTiendaMVC\\Views\\Productos\\Delete.cshtml",
+              "RelativeToolTip": "MiTiendaMVC\\Views\\Productos\\Delete.cshtml",
+              "ViewState": "AgIAAAoAAAAAAAAAAAAgwBwAAAAyAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-06-12T23:26:32.947Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\ASUS\\Documents\\ProyectosASP\\MiTiendaMVC\\MiTiendaMVC\\Views\\Home\\Index.cshtml",
+              "RelativeDocumentMoniker": "MiTiendaMVC\\Views\\Home\\Index.cshtml",
+              "ToolTip": "C:\\Users\\ASUS\\Documents\\ProyectosASP\\MiTiendaMVC\\MiTiendaMVC\\Views\\Home\\Index.cshtml",
+              "RelativeToolTip": "MiTiendaMVC\\Views\\Home\\Index.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABoAAAAGAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-06-13T01:31:34.842Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "20260613012120_AgregarCiudadRelacion_v2.cs",
+              "DocumentMoniker": "C:\\Users\\ASUS\\Documents\\ProyectosASP\\MiTiendaMVC\\MiTiendaMVC\\Migrations\\20260613012120_AgregarCiudadRelacion_v2.cs",
+              "RelativeDocumentMoniker": "MiTiendaMVC\\Migrations\\20260613012120_AgregarCiudadRelacion_v2.cs",
+              "ToolTip": "C:\\Users\\ASUS\\Documents\\ProyectosASP\\MiTiendaMVC\\MiTiendaMVC\\Migrations\\20260613012120_AgregarCiudadRelacion_v2.cs",
+              "RelativeToolTip": "MiTiendaMVC\\Migrations\\20260613012120_AgregarCiudadRelacion_v2.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-13T01:21:21.1Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "20260613012426_AgregarCiudadRelacion_v2.cs",
+              "DocumentMoniker": "C:\\Users\\ASUS\\Documents\\ProyectosASP\\MiTiendaMVC\\MiTiendaMVC\\Migrations\\20260613012426_AgregarCiudadRelacion_v2.cs",
+              "RelativeDocumentMoniker": "MiTiendaMVC\\Migrations\\20260613012426_AgregarCiudadRelacion_v2.cs",
+              "ToolTip": "C:\\Users\\ASUS\\Documents\\ProyectosASP\\MiTiendaMVC\\MiTiendaMVC\\Migrations\\20260613012426_AgregarCiudadRelacion_v2.cs",
+              "RelativeToolTip": "MiTiendaMVC\\Migrations\\20260613012426_AgregarCiudadRelacion_v2.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-13T01:24:27.05Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "Ciudad.cs",
+              "DocumentMoniker": "C:\\Users\\ASUS\\Documents\\ProyectosASP\\MiTiendaMVC\\MiTiendaMVC\\Models\\Ciudad.cs",
+              "RelativeDocumentMoniker": "MiTiendaMVC\\Models\\Ciudad.cs",
+              "ToolTip": "C:\\Users\\ASUS\\Documents\\ProyectosASP\\MiTiendaMVC\\MiTiendaMVC\\Models\\Ciudad.cs",
+              "RelativeToolTip": "MiTiendaMVC\\Models\\Ciudad.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-13T01:08:51.605Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "ApplicationDbContext.cs",
+              "DocumentMoniker": "C:\\Users\\ASUS\\Documents\\ProyectosASP\\MiTiendaMVC\\MiTiendaMVC\\Data\\ApplicationDbContext.cs",
+              "RelativeDocumentMoniker": "MiTiendaMVC\\Data\\ApplicationDbContext.cs",
+              "ToolTip": "C:\\Users\\ASUS\\Documents\\ProyectosASP\\MiTiendaMVC\\MiTiendaMVC\\Data\\ApplicationDbContext.cs",
+              "RelativeToolTip": "MiTiendaMVC\\Data\\ApplicationDbContext.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACUAAAAQAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-12T22:57:15.619Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Producto.cs",
+              "DocumentMoniker": "C:\\Users\\ASUS\\Documents\\ProyectosASP\\MiTiendaMVC\\MiTiendaMVC\\Models\\Producto.cs",
+              "RelativeDocumentMoniker": "MiTiendaMVC\\Models\\Producto.cs",
+              "ToolTip": "C:\\Users\\ASUS\\Documents\\ProyectosASP\\MiTiendaMVC\\MiTiendaMVC\\Models\\Producto.cs",
+              "RelativeToolTip": "MiTiendaMVC\\Models\\Producto.cs",
+              "ViewState": "AgIAAAgAAAAAAAAAAAAmwBoAAAArAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-12T22:56:28.07Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "Edit.cshtml",
+              "DocumentMoniker": "C:\\Users\\ASUS\\Documents\\ProyectosASP\\MiTiendaMVC\\MiTiendaMVC\\Views\\Productos\\Edit.cshtml",
+              "RelativeDocumentMoniker": "MiTiendaMVC\\Views\\Productos\\Edit.cshtml",
+              "ToolTip": "C:\\Users\\ASUS\\Documents\\ProyectosASP\\MiTiendaMVC\\MiTiendaMVC\\Views\\Productos\\Edit.cshtml",
+              "RelativeToolTip": "MiTiendaMVC\\Views\\Productos\\Edit.cshtml",
+              "ViewState": "AgIAABkAAAAAAAAAAAAgwDQAAAAGAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-06-12T23:26:18.956Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "Create.cshtml",
+              "DocumentMoniker": "C:\\Users\\ASUS\\Documents\\ProyectosASP\\MiTiendaMVC\\MiTiendaMVC\\Views\\Productos\\Create.cshtml",
+              "RelativeDocumentMoniker": "MiTiendaMVC\\Views\\Productos\\Create.cshtml",
+              "ToolTip": "C:\\Users\\ASUS\\Documents\\ProyectosASP\\MiTiendaMVC\\MiTiendaMVC\\Views\\Productos\\Create.cshtml",
+              "RelativeToolTip": "MiTiendaMVC\\Views\\Productos\\Create.cshtml",
+              "ViewState": "AgIAABgAAAAAAAAAAAAgwDMAAAAGAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-06-12T23:26:02.355Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Users\\ASUS\\Documents\\ProyectosASP\\MiTiendaMVC\\MiTiendaMVC\\appsettings.json",
+              "RelativeDocumentMoniker": "MiTiendaMVC\\appsettings.json",
+              "ToolTip": "C:\\Users\\ASUS\\Documents\\ProyectosASP\\MiTiendaMVC\\MiTiendaMVC\\appsettings.json",
+              "RelativeToolTip": "MiTiendaMVC\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-06-12T22:50:52.722Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "ProductosController.cs",
+              "DocumentMoniker": "C:\\Users\\ASUS\\Documents\\ProyectosASP\\MiTiendaMVC\\MiTiendaMVC\\Controllers\\ProductosController.cs",
+              "RelativeDocumentMoniker": "MiTiendaMVC\\Controllers\\ProductosController.cs",
+              "ToolTip": "C:\\Users\\ASUS\\Documents\\ProyectosASP\\MiTiendaMVC\\MiTiendaMVC\\Controllers\\ProductosController.cs",
+              "RelativeToolTip": "MiTiendaMVC\\Controllers\\ProductosController.cs",
+              "ViewState": "AgIAAGQAAAAAAAAAAAAcwH8AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-12T23:24:55.433Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\ASUS\\Documents\\ProyectosASP\\MiTiendaMVC\\MiTiendaMVC\\Program.cs",
+              "RelativeDocumentMoniker": "MiTiendaMVC\\Program.cs",
+              "ToolTip": "C:\\Users\\ASUS\\Documents\\ProyectosASP\\MiTiendaMVC\\MiTiendaMVC\\Program.cs",
+              "RelativeToolTip": "MiTiendaMVC\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACMAAAAKAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-12T22:57:41.398Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "_Layout.cshtml",
+              "DocumentMoniker": "C:\\Users\\ASUS\\Documents\\ProyectosASP\\MiTiendaMVC\\MiTiendaMVC\\Views\\Shared\\_Layout.cshtml",
+              "RelativeDocumentMoniker": "MiTiendaMVC\\Views\\Shared\\_Layout.cshtml",
+              "ToolTip": "C:\\Users\\ASUS\\Documents\\ProyectosASP\\MiTiendaMVC\\MiTiendaMVC\\Views\\Shared\\_Layout.cshtml",
+              "RelativeToolTip": "MiTiendaMVC\\Views\\Shared\\_Layout.cshtml",
+              "ViewState": "AgIAADYAAAAAAAAAAAAAAEQAAAAHAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-06-13T01:04:51.692Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "site.css",
+              "DocumentMoniker": "C:\\Users\\ASUS\\Documents\\ProyectosASP\\MiTiendaMVC\\MiTiendaMVC\\wwwroot\\css\\site.css",
+              "RelativeDocumentMoniker": "MiTiendaMVC\\wwwroot\\css\\site.css",
+              "ToolTip": "C:\\Users\\ASUS\\Documents\\ProyectosASP\\MiTiendaMVC\\MiTiendaMVC\\wwwroot\\css\\site.css",
+              "RelativeToolTip": "MiTiendaMVC\\wwwroot\\css\\site.css",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003000|",
+              "WhenOpened": "2026-06-13T01:03:03.525Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "20260612225846_Inicial.cs",
+              "DocumentMoniker": "C:\\Users\\ASUS\\Documents\\ProyectosASP\\MiTiendaMVC\\MiTiendaMVC\\Migrations\\20260612225846_Inicial.cs",
+              "RelativeDocumentMoniker": "MiTiendaMVC\\Migrations\\20260612225846_Inicial.cs",
+              "ToolTip": "C:\\Users\\ASUS\\Documents\\ProyectosASP\\MiTiendaMVC\\MiTiendaMVC\\Migrations\\20260612225846_Inicial.cs",
+              "RelativeToolTip": "MiTiendaMVC\\Migrations\\20260612225846_Inicial.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAAgAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-12T22:58:46.916Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

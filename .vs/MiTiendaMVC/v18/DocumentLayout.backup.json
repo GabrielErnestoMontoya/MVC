@@ -1,0 +1,348 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\DELL\\Desktop\\TiendaMVC\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{E8FBC8B2-8BEB-479C-8526-03BD533AD913}|MiTiendaMVC\\MiTiendaMVC.csproj|c:\\users\\dell\\desktop\\tiendamvc\\mitiendamvc\\views\\laptops\\delete.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{E8FBC8B2-8BEB-479C-8526-03BD533AD913}|MiTiendaMVC\\MiTiendaMVC.csproj|solutionrelative:mitiendamvc\\views\\laptops\\delete.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E8FBC8B2-8BEB-479C-8526-03BD533AD913}|MiTiendaMVC\\MiTiendaMVC.csproj|c:\\users\\dell\\desktop\\tiendamvc\\mitiendamvc\\scriptbd.sql||{CC5D8DF0-88F4-4BB2-9DBB-B48CEE65C30A}",
+      "RelativeMoniker": "D:0:0:{E8FBC8B2-8BEB-479C-8526-03BD533AD913}|MiTiendaMVC\\MiTiendaMVC.csproj|solutionrelative:mitiendamvc\\scriptbd.sql||{CC5D8DF0-88F4-4BB2-9DBB-B48CEE65C30A}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E8FBC8B2-8BEB-479C-8526-03BD533AD913}|MiTiendaMVC\\MiTiendaMVC.csproj|c:\\users\\dell\\desktop\\tiendamvc\\mitiendamvc\\controllers\\laptopscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E8FBC8B2-8BEB-479C-8526-03BD533AD913}|MiTiendaMVC\\MiTiendaMVC.csproj|solutionrelative:mitiendamvc\\controllers\\laptopscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E8FBC8B2-8BEB-479C-8526-03BD533AD913}|MiTiendaMVC\\MiTiendaMVC.csproj|c:\\users\\dell\\desktop\\tiendamvc\\mitiendamvc\\views\\laptops\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{E8FBC8B2-8BEB-479C-8526-03BD533AD913}|MiTiendaMVC\\MiTiendaMVC.csproj|solutionrelative:mitiendamvc\\views\\laptops\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E8FBC8B2-8BEB-479C-8526-03BD533AD913}|MiTiendaMVC\\MiTiendaMVC.csproj|c:\\users\\dell\\desktop\\tiendamvc\\mitiendamvc\\views\\laptops\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{E8FBC8B2-8BEB-479C-8526-03BD533AD913}|MiTiendaMVC\\MiTiendaMVC.csproj|solutionrelative:mitiendamvc\\views\\laptops\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E8FBC8B2-8BEB-479C-8526-03BD533AD913}|MiTiendaMVC\\MiTiendaMVC.csproj|c:\\users\\dell\\desktop\\tiendamvc\\mitiendamvc\\models\\laptop.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E8FBC8B2-8BEB-479C-8526-03BD533AD913}|MiTiendaMVC\\MiTiendaMVC.csproj|solutionrelative:mitiendamvc\\models\\laptop.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E8FBC8B2-8BEB-479C-8526-03BD533AD913}|MiTiendaMVC\\MiTiendaMVC.csproj|c:\\users\\dell\\desktop\\tiendamvc\\mitiendamvc\\data\\applicationdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E8FBC8B2-8BEB-479C-8526-03BD533AD913}|MiTiendaMVC\\MiTiendaMVC.csproj|solutionrelative:mitiendamvc\\data\\applicationdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E8FBC8B2-8BEB-479C-8526-03BD533AD913}|MiTiendaMVC\\MiTiendaMVC.csproj|c:\\users\\dell\\desktop\\tiendamvc\\mitiendamvc\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{E8FBC8B2-8BEB-479C-8526-03BD533AD913}|MiTiendaMVC\\MiTiendaMVC.csproj|solutionrelative:mitiendamvc\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E8FBC8B2-8BEB-479C-8526-03BD533AD913}|MiTiendaMVC\\MiTiendaMVC.csproj|c:\\users\\dell\\desktop\\tiendamvc\\mitiendamvc\\views\\laptops\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{E8FBC8B2-8BEB-479C-8526-03BD533AD913}|MiTiendaMVC\\MiTiendaMVC.csproj|solutionrelative:mitiendamvc\\views\\laptops\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E8FBC8B2-8BEB-479C-8526-03BD533AD913}|MiTiendaMVC\\MiTiendaMVC.csproj|c:\\users\\dell\\desktop\\tiendamvc\\mitiendamvc\\views\\home\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{E8FBC8B2-8BEB-479C-8526-03BD533AD913}|MiTiendaMVC\\MiTiendaMVC.csproj|solutionrelative:mitiendamvc\\views\\home\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E8FBC8B2-8BEB-479C-8526-03BD533AD913}|MiTiendaMVC\\MiTiendaMVC.csproj|c:\\users\\dell\\desktop\\tiendamvc\\mitiendamvc\\views\\laptops\\details.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{E8FBC8B2-8BEB-479C-8526-03BD533AD913}|MiTiendaMVC\\MiTiendaMVC.csproj|solutionrelative:mitiendamvc\\views\\laptops\\details.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E8FBC8B2-8BEB-479C-8526-03BD533AD913}|MiTiendaMVC\\MiTiendaMVC.csproj|c:\\users\\dell\\desktop\\tiendamvc\\mitiendamvc\\wwwroot\\css\\steampunk.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}",
+      "RelativeMoniker": "D:0:0:{E8FBC8B2-8BEB-479C-8526-03BD533AD913}|MiTiendaMVC\\MiTiendaMVC.csproj|solutionrelative:mitiendamvc\\wwwroot\\css\\steampunk.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E8FBC8B2-8BEB-479C-8526-03BD533AD913}|MiTiendaMVC\\MiTiendaMVC.csproj|c:\\users\\dell\\desktop\\tiendamvc\\mitiendamvc\\models\\errorviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E8FBC8B2-8BEB-479C-8526-03BD533AD913}|MiTiendaMVC\\MiTiendaMVC.csproj|solutionrelative:mitiendamvc\\models\\errorviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E8FBC8B2-8BEB-479C-8526-03BD533AD913}|MiTiendaMVC\\MiTiendaMVC.csproj|c:\\users\\dell\\desktop\\tiendamvc\\mitiendamvc\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E8FBC8B2-8BEB-479C-8526-03BD533AD913}|MiTiendaMVC\\MiTiendaMVC.csproj|solutionrelative:mitiendamvc\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\ASUS\\Documents\\ProyectosASP\\MiTiendaMVC\\MiTiendaMVC\\Migrations\\20260613012120_AgregarCiudadRelacion_v2.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E8FBC8B2-8BEB-479C-8526-03BD533AD913}|MiTiendaMVC\\MiTiendaMVC.csproj|c:\\users\\dell\\desktop\\tiendamvc\\mitiendamvc\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{E8FBC8B2-8BEB-479C-8526-03BD533AD913}|MiTiendaMVC\\MiTiendaMVC.csproj|solutionrelative:mitiendamvc\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E8FBC8B2-8BEB-479C-8526-03BD533AD913}|MiTiendaMVC\\MiTiendaMVC.csproj|c:\\users\\dell\\desktop\\tiendamvc\\mitiendamvc\\migrations\\20260612225846_inicial.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E8FBC8B2-8BEB-479C-8526-03BD533AD913}|MiTiendaMVC\\MiTiendaMVC.csproj|solutionrelative:mitiendamvc\\migrations\\20260612225846_inicial.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E8FBC8B2-8BEB-479C-8526-03BD533AD913}|MiTiendaMVC\\MiTiendaMVC.csproj|c:\\users\\dell\\desktop\\tiendamvc\\mitiendamvc\\migrations\\20260613012426_agregarciudadrelacion_v2.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E8FBC8B2-8BEB-479C-8526-03BD533AD913}|MiTiendaMVC\\MiTiendaMVC.csproj|solutionrelative:mitiendamvc\\migrations\\20260613012426_agregarciudadrelacion_v2.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E8FBC8B2-8BEB-479C-8526-03BD533AD913}|MiTiendaMVC\\MiTiendaMVC.csproj|c:\\users\\dell\\desktop\\tiendamvc\\mitiendamvc\\scriptbd.sql||{CC5D8DF0-88F4-4BB2-9DBB-B48CEE65C30A}|CodeFrame",
+      "RelativeMoniker": "D:0:0:{E8FBC8B2-8BEB-479C-8526-03BD533AD913}|MiTiendaMVC\\MiTiendaMVC.csproj|solutionrelative:mitiendamvc\\scriptbd.sql||{CC5D8DF0-88F4-4BB2-9DBB-B48CEE65C30A}|CodeFrame"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 9,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{aa2115a1-9712-457b-9047-dbb71ca2cdd2}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{eefa5220-e298-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{1c4feeaa-4718-4aa9-859d-94ce25d182ba}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{3ae79031-e1bc-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{56df62a4-05a3-4e5b-aa1a-99371ccfb997}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{1c64b9c2-e352-428e-a56d-0ace190b99a6}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Laptop.cs",
+              "DocumentMoniker": "C:\\Users\\DELL\\Desktop\\TiendaMVC\\MiTiendaMVC\\Models\\Laptop.cs",
+              "RelativeDocumentMoniker": "MiTiendaMVC\\Models\\Laptop.cs",
+              "ToolTip": "C:\\Users\\DELL\\Desktop\\TiendaMVC\\MiTiendaMVC\\Models\\Laptop.cs",
+              "RelativeToolTip": "MiTiendaMVC\\Models\\Laptop.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-14T02:15:28.324Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "LaptopsController.cs",
+              "DocumentMoniker": "C:\\Users\\DELL\\Desktop\\TiendaMVC\\MiTiendaMVC\\Controllers\\LaptopsController.cs",
+              "RelativeDocumentMoniker": "MiTiendaMVC\\Controllers\\LaptopsController.cs",
+              "ToolTip": "C:\\Users\\DELL\\Desktop\\TiendaMVC\\MiTiendaMVC\\Controllers\\LaptopsController.cs",
+              "RelativeToolTip": "MiTiendaMVC\\Controllers\\LaptopsController.cs",
+              "ViewState": "AgIAAFYAAAAAAAAAAAAwwHMAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-14T02:15:28.344Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "_Layout.cshtml",
+              "DocumentMoniker": "C:\\Users\\DELL\\Desktop\\TiendaMVC\\MiTiendaMVC\\Views\\Shared\\_Layout.cshtml",
+              "RelativeDocumentMoniker": "MiTiendaMVC\\Views\\Shared\\_Layout.cshtml",
+              "ToolTip": "C:\\Users\\DELL\\Desktop\\TiendaMVC\\MiTiendaMVC\\Views\\Shared\\_Layout.cshtml",
+              "RelativeToolTip": "MiTiendaMVC\\Views\\Shared\\_Layout.cshtml",
+              "ViewState": "AgIAACsAAAAAAAAAAAAwwEYAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-06-14T02:15:28.353Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Delete.cshtml",
+              "DocumentMoniker": "C:\\Users\\DELL\\Desktop\\TiendaMVC\\MiTiendaMVC\\Views\\Laptops\\Delete.cshtml",
+              "RelativeDocumentMoniker": "MiTiendaMVC\\Views\\Laptops\\Delete.cshtml",
+              "ToolTip": "C:\\Users\\DELL\\Desktop\\TiendaMVC\\MiTiendaMVC\\Views\\Laptops\\Delete.cshtml",
+              "RelativeToolTip": "MiTiendaMVC\\Views\\Laptops\\Delete.cshtml",
+              "ViewState": "AgIAABcAAAAAAAAAAAAwwDIAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-06-14T02:58:45.221Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Create.cshtml",
+              "DocumentMoniker": "C:\\Users\\DELL\\Desktop\\TiendaMVC\\MiTiendaMVC\\Views\\Laptops\\Create.cshtml",
+              "RelativeDocumentMoniker": "MiTiendaMVC\\Views\\Laptops\\Create.cshtml",
+              "ToolTip": "C:\\Users\\DELL\\Desktop\\TiendaMVC\\MiTiendaMVC\\Views\\Laptops\\Create.cshtml",
+              "RelativeToolTip": "MiTiendaMVC\\Views\\Laptops\\Create.cshtml",
+              "ViewState": "AgIAAC0AAAAAAAAAAAAwwGYAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-06-14T02:15:28.332Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "ApplicationDbContext.cs",
+              "DocumentMoniker": "C:\\Users\\DELL\\Desktop\\TiendaMVC\\MiTiendaMVC\\Data\\ApplicationDbContext.cs",
+              "RelativeDocumentMoniker": "MiTiendaMVC\\Data\\ApplicationDbContext.cs",
+              "ToolTip": "C:\\Users\\DELL\\Desktop\\TiendaMVC\\MiTiendaMVC\\Data\\ApplicationDbContext.cs",
+              "RelativeToolTip": "MiTiendaMVC\\Data\\ApplicationDbContext.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAEAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-14T02:15:28.32Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "ScriptBD.sql ",
+              "DocumentMoniker": "C:\\Users\\DELL\\Desktop\\TiendaMVC\\MiTiendaMVC\\ScriptBD.sql",
+              "RelativeDocumentMoniker": "MiTiendaMVC\\ScriptBD.sql",
+              "ToolTip": "C:\\Users\\DELL\\Desktop\\TiendaMVC\\MiTiendaMVC\\ScriptBD.sql",
+              "RelativeToolTip": "MiTiendaMVC\\ScriptBD.sql",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000826|",
+              "WhenOpened": "2026-06-14T02:34:16.365Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Edit.cshtml",
+              "DocumentMoniker": "C:\\Users\\DELL\\Desktop\\TiendaMVC\\MiTiendaMVC\\Views\\Laptops\\Edit.cshtml",
+              "RelativeDocumentMoniker": "MiTiendaMVC\\Views\\Laptops\\Edit.cshtml",
+              "ToolTip": "C:\\Users\\DELL\\Desktop\\TiendaMVC\\MiTiendaMVC\\Views\\Laptops\\Edit.cshtml",
+              "RelativeToolTip": "MiTiendaMVC\\Views\\Laptops\\Edit.cshtml",
+              "ViewState": "AgIAACAAAAAAAAAAAAAwwDAAAACGAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-06-14T02:15:28.328Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "Details.cshtml",
+              "DocumentMoniker": "C:\\Users\\DELL\\Desktop\\TiendaMVC\\MiTiendaMVC\\Views\\Laptops\\Details.cshtml",
+              "RelativeDocumentMoniker": "MiTiendaMVC\\Views\\Laptops\\Details.cshtml",
+              "ToolTip": "C:\\Users\\DELL\\Desktop\\TiendaMVC\\MiTiendaMVC\\Views\\Laptops\\Details.cshtml",
+              "RelativeToolTip": "MiTiendaMVC\\Views\\Laptops\\Details.cshtml",
+              "ViewState": "AgIAABoAAAAAAAAAAAAwwDcAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-06-14T02:59:05.509Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "steampunk.css",
+              "DocumentMoniker": "C:\\Users\\DELL\\Desktop\\TiendaMVC\\MiTiendaMVC\\wwwroot\\css\\steampunk.css",
+              "RelativeDocumentMoniker": "MiTiendaMVC\\wwwroot\\css\\steampunk.css",
+              "ToolTip": "C:\\Users\\DELL\\Desktop\\TiendaMVC\\MiTiendaMVC\\wwwroot\\css\\steampunk.css",
+              "RelativeToolTip": "MiTiendaMVC\\wwwroot\\css\\steampunk.css",
+              "ViewState": "AgIAAGMAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003000|",
+              "WhenOpened": "2026-06-14T02:42:44.778Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\DELL\\Desktop\\TiendaMVC\\MiTiendaMVC\\Views\\Home\\Index.cshtml",
+              "RelativeDocumentMoniker": "MiTiendaMVC\\Views\\Home\\Index.cshtml",
+              "ToolTip": "C:\\Users\\DELL\\Desktop\\TiendaMVC\\MiTiendaMVC\\Views\\Home\\Index.cshtml",
+              "RelativeToolTip": "MiTiendaMVC\\Views\\Home\\Index.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAB4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-06-14T02:15:28.3Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\DELL\\Desktop\\TiendaMVC\\MiTiendaMVC\\Views\\Laptops\\Index.cshtml",
+              "RelativeDocumentMoniker": "MiTiendaMVC\\Views\\Laptops\\Index.cshtml",
+              "ToolTip": "C:\\Users\\DELL\\Desktop\\TiendaMVC\\MiTiendaMVC\\Views\\Laptops\\Index.cshtml",
+              "RelativeToolTip": "MiTiendaMVC\\Views\\Laptops\\Index.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAADsAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-06-14T02:15:28.273Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "ErrorViewModel.cs",
+              "DocumentMoniker": "C:\\Users\\DELL\\Desktop\\TiendaMVC\\MiTiendaMVC\\Models\\ErrorViewModel.cs",
+              "RelativeDocumentMoniker": "MiTiendaMVC\\Models\\ErrorViewModel.cs",
+              "ToolTip": "C:\\Users\\DELL\\Desktop\\TiendaMVC\\MiTiendaMVC\\Models\\ErrorViewModel.cs",
+              "RelativeToolTip": "MiTiendaMVC\\Models\\ErrorViewModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-14T02:40:26.327Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\DELL\\Desktop\\TiendaMVC\\MiTiendaMVC\\Program.cs",
+              "RelativeDocumentMoniker": "MiTiendaMVC\\Program.cs",
+              "ToolTip": "C:\\Users\\DELL\\Desktop\\TiendaMVC\\MiTiendaMVC\\Program.cs",
+              "RelativeToolTip": "MiTiendaMVC\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACMAAAAKAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-14T02:15:28.348Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "20260613012426_AgregarCiudadRelacion_v2.cs",
+              "DocumentMoniker": "C:\\Users\\DELL\\Desktop\\TiendaMVC\\MiTiendaMVC\\Migrations\\20260613012426_AgregarCiudadRelacion_v2.cs",
+              "RelativeDocumentMoniker": "MiTiendaMVC\\Migrations\\20260613012426_AgregarCiudadRelacion_v2.cs",
+              "ToolTip": "C:\\Users\\DELL\\Desktop\\TiendaMVC\\MiTiendaMVC\\Migrations\\20260613012426_AgregarCiudadRelacion_v2.cs",
+              "RelativeToolTip": "MiTiendaMVC\\Migrations\\20260613012426_AgregarCiudadRelacion_v2.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-14T02:15:28.31Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "20260613012120_AgregarCiudadRelacion_v2.cs",
+              "DocumentMoniker": "C:\\Users\\ASUS\\Documents\\ProyectosASP\\MiTiendaMVC\\MiTiendaMVC\\Migrations\\20260613012120_AgregarCiudadRelacion_v2.cs",
+              "RelativeDocumentMoniker": "..\\..\\..\\ASUS\\Documents\\ProyectosASP\\MiTiendaMVC\\MiTiendaMVC\\Migrations\\20260613012120_AgregarCiudadRelacion_v2.cs",
+              "ToolTip": "C:\\Users\\ASUS\\Documents\\ProyectosASP\\MiTiendaMVC\\MiTiendaMVC\\Migrations\\20260613012120_AgregarCiudadRelacion_v2.cs",
+              "RelativeToolTip": "..\\..\\..\\ASUS\\Documents\\ProyectosASP\\MiTiendaMVC\\MiTiendaMVC\\Migrations\\20260613012120_AgregarCiudadRelacion_v2.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-14T02:15:28.305Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Users\\DELL\\Desktop\\TiendaMVC\\MiTiendaMVC\\appsettings.json",
+              "RelativeDocumentMoniker": "MiTiendaMVC\\appsettings.json",
+              "ToolTip": "C:\\Users\\DELL\\Desktop\\TiendaMVC\\MiTiendaMVC\\appsettings.json",
+              "RelativeToolTip": "MiTiendaMVC\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-06-14T02:15:28.339Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "20260612225846_Inicial.cs",
+              "DocumentMoniker": "C:\\Users\\DELL\\Desktop\\TiendaMVC\\MiTiendaMVC\\Migrations\\20260612225846_Inicial.cs",
+              "RelativeDocumentMoniker": "MiTiendaMVC\\Migrations\\20260612225846_Inicial.cs",
+              "ToolTip": "C:\\Users\\DELL\\Desktop\\TiendaMVC\\MiTiendaMVC\\Migrations\\20260612225846_Inicial.cs",
+              "RelativeToolTip": "MiTiendaMVC\\Migrations\\20260612225846_Inicial.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAAgAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-14T02:15:28.361Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
